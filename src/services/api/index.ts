@@ -1,0 +1,13 @@
+export * from "./core/errors";
+export * from "./core/pagination";
+export * from "./core/auth";
+export * from "./core/validate";
+export * from "./core/response";
+export * from "./context";
+export * from "./repositories";
+export { partsApiService } from "./domain/parts.service";
+export { storesApiService } from "./domain/stores.service";
+export { servicesApiService } from "./domain/services.service";
+export { appointmentsApiService } from "./domain/appointments.service";
+export { ordersApiService } from "./domain/orders.service";
+export { searchApiService, type SearchResult } from "./search.service";

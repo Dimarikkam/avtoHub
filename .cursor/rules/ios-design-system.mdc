@@ -1,0 +1,42 @@
+---
+description: AutoHub iOS mobile design system — strict visual compliance
+globs: src/**/*.{tsx,ts,css}
+alwaysApply: true
+---
+
+# AutoHub iOS Design System
+
+All UI MUST match approved mockups: iPhone-style, mobile-first, premium (Uber / Avito / Ozon / Yandex Go).
+
+## Tokens (use `designTokens` from `@/shared/config/design-tokens`)
+
+- Primary: `#007AFF`
+- Background: `#F2F2F7`
+- Surface: `#FFFFFF`
+- Text: `#1C1C1E` / secondary `#8E8E93`
+- Card radius: **24px** (`rounded-3xl`, `.ios-card`)
+- Button radius: **20px** (`rounded-2xl`)
+- Min touch: **52px** height for buttons and search
+
+## CSS classes (prefer over custom styles)
+
+- `.ios-card`, `.ios-section`, `.ios-surface`
+- `.ios-large-title`, `.ios-title-2`, `.ios-body`, `.ios-subhead`
+- `.ios-search`, `.ios-btn-primary`, `.ios-sticky-cta`
+- `.ios-segment` + `.ios-segment-item-active`
+
+## Forbidden
+
+- Bootstrap / Material UI patterns
+- Dark heavy shadows, small buttons (<44px)
+- Admin tables, dense layouts
+- Generic marketplace templates
+- `rounded-md` on cards (use `rounded-3xl`)
+
+## Components
+
+Use `@/shared/ui` primitives. Lucide icons: `stroke-[1.75]`, size 20–24px.
+
+## Typography
+
+SF Pro system stack via `font-sans` — no Inter.
